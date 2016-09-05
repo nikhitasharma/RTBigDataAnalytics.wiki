@@ -1,4 +1,5 @@
 Welcome to the RTBigData_Labs-Lab1 wiki!
+This task was done to perform wordcount using map reduce programming. The concept of key value pairs is used in the map reduce process.
 
 ![](https://www.dropbox.com/s/4qd4eq9wwo0vykd/assignmnt13.png?dl=0)![]
 
@@ -12,7 +13,7 @@ https://cloud.githubusercontent.com/assets/19804033/18250799/f1edca50-734a-11e6-
 
 https://cloud.githubusercontent.com/assets/19804033/18250800/f355a0f2-734a-11e6-8d13-00f4b5f9019a.png
 
-This task was done to perform wordcount using map reduce programming. The concept of key value pairs is used in the map reduce process.
+
 
 
 
