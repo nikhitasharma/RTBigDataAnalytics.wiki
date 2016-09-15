@@ -1,1 +1,1 @@
-Welcome to the RTBigData_Labs-Lab1 wiki!
+Welcome to the RTBigDataAnalyitcs wiki!
