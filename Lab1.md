@@ -1,6 +1,9 @@
-Welcome to the RTBigData_Labs-Lab1 wiki!
+Welcome to the RTBigDataAnalytics wiki!
+
+Code for lab 1: SentenceCount.scala  
 This task was done to perform wordcount using map reduce programming. The concept of key value pairs is used in the map reduce process.
 
+Images for Lab 1:
 ![](https://www.dropbox.com/s/4qd4eq9wwo0vykd/assignmnt13.png?dl=0)![]
 
 (https://www.dropbox.com/s/v7ok99pjoczzhqh/assignmnt1.png?dl=0)![]
